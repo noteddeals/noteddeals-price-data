@@ -1,0 +1,15 @@
+category,deals_posted,posted_again_within_7_days,posted_again_within_30_days,share_within_7_days_pct,share_within_30_days_pct,came_back_lower,came_back_same,came_back_higher,median_days_to_next_post
+All categories,5159,267,1192,5,23,426,690,76,11
+Gaming & Media,252,21,115,8,46,49,63,3,12
+Kids & Toys,478,34,199,7,42,56,132,11,9
+Tools & DIY,530,37,172,7,32,43,122,7,11
+Tech & Electronics,781,35,184,4,24,85,94,5,12
+Grocery & Health,561,42,123,7,22,39,63,21,10
+Sports & Outdoors,220,5,46,2,21,8,36,2,11
+Beauty & Personal,260,20,52,8,20,25,22,5,8
+Books & Media,597,13,92,2,15,36,54,2,12
+Home & Kitchen,825,34,123,4,15,54,61,8,10
+Apparel & Shoes,429,19,62,4,14,24,31,7,10
+Auto & Garage,66,5,9,8,14,2,6,1,6
+Seasonal & Gifts,93,2,9,2,10,4,3,2,12
+Pet Supplies,67,0,6,0,9,1,3,2,9
