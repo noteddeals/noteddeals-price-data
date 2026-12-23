@@ -1,0 +1,40 @@
+{
+  "title": "Noted Deals Open US Online Retail Pricing Datasets",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Kaya, Emre",
+      "affiliation": "Noted Deals"
+    }
+  ],
+  "description": "<p>Open CC BY 4.0 datasets tracking US online deal repeat rates and Black Friday 2026 vs. October pricing, published by <a href=\"https://noteddeals.com/data\">Noted Deals</a>.</p><ul><li><strong>repeat-price-drops.csv</strong> — 30-day and 7-day repeat price-drop rates, direction of returning prices, and median wait times across 13 consumer categories (<a href=\"https://noteddeals.com/data/repeat-price-drops\">live report</a> · <a href=\"https://noteddeals.com/tools/deal-wait-calculator\">interactive wait-or-buy calculator</a>).</li><li><strong>black-friday-2026.csv</strong> — Like-for-like price comparison of 175 matched products posted both in October 2026 and during Black Friday week through Cyber Monday (<a href=\"https://noteddeals.com/data/black-friday-2026\">full report</a>).</li></ul><p><em>Methodology note: Figures reflect deals posted on Noted Deals (matching identical offer terms) and are not a complete historical record of all US retail prices.</em></p>",
+  "keywords": [
+    "retail pricing",
+    "ecommerce",
+    "online deals",
+    "price drops",
+    "black friday",
+    "consumer shopping",
+    "open data",
+    "US retail"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://noteddeals.com/data",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://noteddeals.com/tools/deal-wait-calculator",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/noteddeals/us-deal-repeat-rates-and-black-friday-2026-pricing",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
