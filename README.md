@@ -9,12 +9,12 @@ Open, aggregated CSV datasets measuring US online deal patterns from [Noted Deal
 ## Datasets Included
 
 ### 1. `data/repeat-price-drops.csv` — How Often Online Deals Come Back Within 30 Days
-- **Coverage:** 5,159 deals posted on Noted Deals from Oct 13 to Nov 13, 2026, tracked for 30 days after each post.
+- **Coverage:** 6,651 deals posted on Noted Deals from Oct 13 to Nov 20, 2026 (updated Dec 21, 2026), tracked for 30 days after each post.
 - **Key findings:**
-  - **23%** (1,192) returned within 30 days; **5%** (267) within 7 days.
+  - **23%** (1,553) returned within 30 days; **5%** (351) within 7 days.
   - Of returning products: **36%** came back lower (median drop 10%), **58%** came back at the same price (±1%), and **6%** came back higher.
   - Median time until the next posted deal: **11 days**.
-  - Highest repeat categories: **Gaming & Media (46%)**, **Kids & Toys (42%)**, **Tools & DIY (32%)**, **Tech & Electronics (24%)**.
+  - Highest repeat categories: **Gaming & Media (44%)**, **Kids & Toys (41%)**, **Tools & DIY (33%)**, **Tech & Electronics (25%)**.
 
 | Column | Description |
 |---|---|
