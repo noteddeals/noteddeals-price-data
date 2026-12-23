@@ -1,10 +1,15 @@
 # Noted Deals Open Pricing Datasets (US, 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25576476.svg)](https://doi.org/10.5281/zenodo.25576476)
+
 Open, aggregated CSV datasets measuring US online deal patterns from [Noted Deals](https://noteddeals.com/data), licensed under **CC BY 4.0**.
 
 - **Live reports & methodology:** https://noteddeals.com/data
 - **Repeat price drops (updated weekly):** https://noteddeals.com/data/repeat-price-drops
 - **Black Friday 2026 vs. October (final):** https://noteddeals.com/data/black-friday-2026
+- **Interactive wait-or-buy calculator:** https://noteddeals.com/tools/deal-wait-calculator
+- **Zenodo archive (permanent DOI):** https://doi.org/10.5281/zenodo.25576476
+- **Kaggle mirror & starter EDA notebook:** [Dataset](https://www.kaggle.com/datasets/noteddeals/us-deal-repeat-rates-and-black-friday-2026-pricing) · [Public EDA Notebook](https://www.kaggle.com/code/noteddeals/us-deal-repeat-rates-black-friday-2026-eda)
 
 ## Datasets Included
 
@@ -54,4 +59,4 @@ These figures reflect deals posted on [Noted Deals](https://noteddeals.com) and 
 ## License & Citation
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Free to use in journalism, research, and analysis with attribution:
 
-> Source: Noted Deals, *Open US Deal Pricing Datasets (2026)*, https://noteddeals.com/data
+> Kaya, E. (2026). *Noted Deals Open US Online Retail Pricing Datasets*. Noted Deals. https://noteddeals.com/data · DOI: https://doi.org/10.5281/zenodo.25576476
