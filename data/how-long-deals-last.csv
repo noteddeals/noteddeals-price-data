@@ -1,0 +1,9 @@
+category,price_drops,ended_within_1_day,ended_within_3_days,ended_within_7_days,still_up_after_7_days,share_1_day_pct,share_3_days_pct,share_7_days_pct
+All categories,547,88,141,209,338,16,26,38
+Apparel & Shoes,53,17,25,33,20,32,47,62
+Kids & Toys,36,9,14,17,19,25,39,47
+Gaming & Media,69,14,21,29,40,20,30,42
+Grocery & Health,97,12,25,36,61,12,26,37
+Home & Kitchen,57,8,12,24,33,14,21,42
+Tech & Electronics,104,9,18,33,71,9,17,32
+Books & Media,47,2,3,10,37,4,6,21
