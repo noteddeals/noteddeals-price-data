@@ -1,5 +1,6 @@
 {
   "title": "Noted Deals Open US Online Retail Pricing Datasets",
+  "version": "2027.01.01",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -9,7 +10,7 @@
       "affiliation": "Noted Deals"
     }
   ],
-  "description": "<p>Open CC BY 4.0 datasets tracking US online deal repeat rates and Black Friday 2026 vs. October pricing, published by <a href=\"https://noteddeals.com/data\">Noted Deals</a>.</p><ul><li><strong>repeat-price-drops.csv</strong> — 30-day and 7-day repeat price-drop rates, direction of returning prices, and median wait times across 13 consumer categories (<a href=\"https://noteddeals.com/data/repeat-price-drops\">live report</a> · <a href=\"https://noteddeals.com/tools/deal-wait-calculator\">interactive wait-or-buy calculator</a>).</li><li><strong>black-friday-2026.csv</strong> — Like-for-like price comparison of 175 matched products posted both in October 2026 and during Black Friday week through Cyber Monday (<a href=\"https://noteddeals.com/data/black-friday-2026\">full report</a>).</li></ul><p><em>Methodology note: Figures reflect deals posted on Noted Deals (matching identical offer terms) and are not a complete historical record of all US retail prices.</em></p>",
+  "description": "<p>Open CC BY 4.0 tables on US online deals from <a href=\"https://noteddeals.com/data\">Noted Deals</a>.</p><ul><li><strong>after-black-friday-2026.csv</strong>: Of 272 products on sale in Black Friday week 2026 and again by December 31, 24% were cheaper, 60% the same and 16% more. <a href=\"https://noteddeals.com/data/after-black-friday-2026\">Report</a></li><li><strong>black-friday-2026.csv</strong>: Products we posted from October 13 to October 31, 2026 and again in Black Friday week: 72% were lower, 4% higher. By category, from our own posted prices. <a href=\"https://noteddeals.com/data/black-friday-2026\">Report</a></li><li><strong>repeat-price-drops.csv</strong>: Of 7,806 deals we posted, 20% came back within 30 days and 4% within 7. How often the price was lower, by category, from our own posts. <a href=\"https://noteddeals.com/data/repeat-price-drops\">Report</a></li><li><strong>how-long-deals-last.csv</strong>: We followed 938 price drops for 7 days each: 18% ended within a day, 32% within 3 days. By category, from our own posts. <a href=\"https://noteddeals.com/data/how-long-deals-last\">Report</a></li><li><strong>how-often-brands-go-on-sale.csv</strong>: We posted a new LEGO deal on 73 of 76 days. The same count for 37 brands, and how often a deal on the same product came back. <a href=\"https://noteddeals.com/data/how-often-brands-go-on-sale\">Report</a></li></ul><p>These are the prices we posted, not a complete price history of any store.</p>",
   "keywords": [
     "retail pricing",
     "ecommerce",
@@ -24,16 +25,6 @@
     {
       "identifier": "https://noteddeals.com/data",
       "relation": "isDocumentedBy",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://noteddeals.com/tools/deal-wait-calculator",
-      "relation": "isSupplementedBy",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://www.kaggle.com/datasets/noteddeals/us-deal-repeat-rates-and-black-friday-2026-pricing",
-      "relation": "isIdenticalTo",
       "scheme": "url"
     }
   ]
